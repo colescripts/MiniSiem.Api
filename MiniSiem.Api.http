@@ -1,0 +1,6 @@
+@MiniSiem.Api_HostAddress = http://localhost:5246
+
+GET {{MiniSiem.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
